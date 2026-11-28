@@ -13,12 +13,22 @@ function Contact() {
     setSending(true);
     setStatus(null);
 
+    const data = Object.fromEntries(new FormData(form.current));
+    const fullName = `${data.user_name} ${data.last_name}`.trim();
+    const params = {
+      ...data,
+      // Alias usados por el template de EmailJS (Subject, From Name, Reply To)
+      name: fullName,
+      email: data.user_email,
+      title: `Mensaje de ${fullName} desde el portafolio`,
+    };
+
     emailjs
-      .sendForm(
-        "service_1bymzns",
-        "template_i5toxnk",
-        form.current,
-        "xjzavFiZb_VNtFrku"
+      .send(
+        "service_kcxkwni",
+        "template_oek90ep",
+        params,
+        "hOmUw7dK3i188TvFU"
       )
       .then(
         () => {
