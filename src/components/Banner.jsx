@@ -55,7 +55,7 @@ function Banner() {
               </span>
             </h1>
             <p>
-              Desarrollador Full Stack con más de 5 años de experiencia
+              Desarrollador Full Stack con más de 3 años de experiencia
               desarrollando aplicaciones web, APIs REST e integraciones
               utilizando NestJS, Laravel, Vue.js, TypeScript, PostgreSQL y
               MySQL. Me motiva enfrentar nuevos desafíos tecnológicos,
