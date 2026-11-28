@@ -43,7 +43,7 @@ function Skills() {
           <Col>
             <div className="skill-bx">
               <h2>Habilidades</h2>
-              <p>Actualmente estas son las tecnologias que manejo</p>
+              <p>Actualmente estas son las tecnologías que manejo</p>
               <Carousel
                 responsive={responsive}
                 infinite={true}

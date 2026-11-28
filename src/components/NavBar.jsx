@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import { Container, Nav, Navbar } from "react-bootstrap";
 import linkedinIcon from "../assets/icons/linkedin.png";
 import githubIcon from "../assets/icons/github.png";
-import uwuLogo from "../assets/icons/uwu.png";
+import uwuLogo from "../assets/icons/uwu-logo.png";
 
 function NavBar() {
   const [activeLink, setActiveLink] = useState("home");
@@ -27,8 +27,10 @@ function NavBar() {
   return (
     <Navbar expand="lg" className={scrolled ? "scrolled" : ""}>
       <Container>
-        <Navbar.Brand href="#home">
-          <img src={uwuLogo} alt="Logo" />
+        <Navbar.Brand href="#home" className="brand-logo">
+          <span className="brand-mark">
+            <img src={uwuLogo} alt="Logo" />
+          </span>
         </Navbar.Brand>
         <Navbar.Toggle aria-controls="basic-navbar-nav">
           <span className="navbar-toggler-icon"></span>
@@ -68,19 +70,30 @@ function NavBar() {
               <a
                 href="https://www.linkedin.com/in/soulofkarma/"
                 target="_blank"
+                rel="noreferrer"
+                aria-label="LinkedIn"
               >
-                <img src={linkedinIcon} alt="" />
+                <img src={linkedinIcon} alt="LinkedIn" />
               </a>
-              <a href="https://github.com/SoulOfKarma" target="_blank">
-                <img src={githubIcon} alt="" />
+              <a
+                href="https://github.com/SoulOfKarma"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="GitHub"
+              >
+                <img src={githubIcon} alt="GitHub" className="icon-github" />
               </a>
             </div>
             <a href="#connect" onClick={() => onUpdateActiveLink("connect")}>
               <button className="vvd">
-                <span>Contactame</span>{" "}
+                <span>Contáctame</span>{" "}
               </button>
             </a>
-            <a href="/portafoliors/document/ResumenCV.pdf" target="_blank">
+            <a
+              href={`${import.meta.env.BASE_URL}document/ResumenCV2.pdf`}
+              target="_blank"
+              rel="noreferrer"
+            >
               <button className="vvcv">
                 <span>Descargar CV</span>{" "}
               </button>

@@ -105,8 +105,53 @@ nav.navbar.scrolled {
   padding: 0px 0;
   background-color: #121212;
 }
+/* Logo monograma */
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff !important;
+  text-decoration: none;
+}
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #34265f 0%, #15122a 75%);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 4px 18px rgba(74, 47, 189, 0.3);
+  overflow: hidden;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out,
+    border-color 0.3s ease-in-out;
+}
+.brand-mark img {
+  width: 92%;
+  height: auto;
+}
+.brand-logo:hover .brand-mark {
+  transform: rotate(-8deg) scale(1.06);
+  border-color: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 6px 24px rgba(170, 54, 124, 0.45);
+}
 nav.navbar a.navbar-brand {
-  width: 9%;
+  margin-right: 40px;
+}
+@media (max-width: 991px) {
+  nav.navbar {
+    background-color: #121212;
+  }
+  span.navbar-text {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 16px 0;
+  }
+  .navbar-text button {
+    margin-left: 0;
+    padding: 12px 22px;
+  }
 }
 nav.navbar .navbar-nav .nav-link.navbar-link {
   font-weight: 400;
@@ -135,6 +180,8 @@ span.navbar-text {
   display: inline-flex;
   border-radius: 50%;
   margin-right: 6px;
+  position: relative;
+  overflow: hidden;
   align-items: center;
   justify-content: center;
   line-height: 1;
@@ -157,6 +204,9 @@ span.navbar-text {
   width: 40%;
   z-index: 1;
   transition: 0.3s ease-in-out;
+}
+.social-icon a img.icon-github {
+  filter: invert(1);
 }
 .social-icon a:hover img {
   filter: brightness(0) saturate(100%) invert(0%) sepia(7%) saturate(98%)
@@ -312,8 +362,31 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
     transform: translateY(-20px);
   }
 }
-.txt-rotate > .wrap {
-  border-right: 0.08em solid #666;
+.banner h1 .txt-rotate {
+  display: block;
+  min-height: 1.1em;
+  margin-top: 8px;
+  background: linear-gradient(90deg, #d14ea0 0%, #7b5cff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.banner h1 .wrap {
+  border-right: 0.08em solid rgba(255, 255, 255, 0.6);
+  padding-right: 4px;
+}
+@media (max-width: 767px) {
+  .banner {
+    padding-top: 160px;
+  }
+  .banner h1 {
+    font-size: 42px;
+  }
+}
+@media (max-width: 480px) {
+  .banner h1 {
+    font-size: 34px;
+  }
 }
 
 /************ Skills Css ************/
@@ -494,7 +567,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 /************ Projects Css ************/
 .contact {
   background: linear-gradient(90.21deg, #aa367c -5.91%, #4a2fbd 111.58%);
-  padding: 60px 0 200px 0;
+  padding: 80px 0;
 }
 .contact img {
   width: 92%;
@@ -566,6 +639,23 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 .contact form button:hover::before {
   width: 100%;
 }
+.contact form button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+.contact .form-status {
+  margin-top: 18px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-weight: 500;
+  background: rgba(0, 0, 0, 0.25);
+}
+.contact .form-status.success {
+  color: #9effb5;
+}
+.contact .form-status.danger {
+  color: #ffb3b3;
+}
 
 /************ Footer Css ************/
 .footer {
@@ -635,8 +725,16 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   letter-spacing: 0.5px;
   border-radius: 18px;
 }
-.footer img {
-  width: 24%;
+.footer {
+  padding-top: 60px;
+}
+.footer-brand {
+  text-align: center;
+}
+@media (min-width: 576px) {
+  .footer-brand {
+    text-align: left;
+  }
 }
 .footer p {
   font-weight: 400;
@@ -646,7 +744,38 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   margin-top: 20px;
 }
 
-.imglogof {
-  padding: 3em;
-}
 
+
+
+/************ Ajustes responsive ************/
+@media (max-width: 767px) {
+  .banner .col-md-4 {
+    text-align: center;
+    margin-top: 60px;
+  }
+  .banner .col-md-4 img {
+    width: 75%;
+    max-width: 320px;
+  }
+  .banner button {
+    margin-top: 36px;
+  }
+  .contact form {
+    padding: 0 12px;
+  }
+  .contact img {
+    width: 80%;
+    display: block;
+    margin: 0 auto 30px auto;
+  }
+  .contact h2 {
+    font-size: 36px;
+    text-align: center;
+  }
+  .footer-brand p {
+    margin-bottom: 18px;
+  }
+  .footer .social-icon {
+    margin-left: 0;
+  }
+}

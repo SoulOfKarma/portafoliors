@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import { ArrowRightCircle } from "react-bootstrap-icons";
-import uwuLogo from "../assets/icons/uwu.png";
 import yo from "../assets/icons/yo.png";
 
 function Banner() {
@@ -50,7 +49,10 @@ function Banner() {
           <Col xs={12} md={6} xl={7}>
             <span className="tagline">Bienvenido</span>
             <h1>
-              {"Hola, Soy Ricardo"} <span className="wrap">{text}</span>{" "}
+              Hola, soy Ricardo
+              <span className="txt-rotate">
+                <span className="wrap">{text}</span>
+              </span>
             </h1>
             <p>
               Desarrollador Full Stack con más de 5 años de experiencia
@@ -60,16 +62,16 @@ function Banner() {
               aprender continuamente y desarrollar soluciones escalables,
               mantenibles y orientadas a las necesidades del negocio.
             </p>
-            <a href="#connect" onClick={() => onUpdateActiveLink("connect")}>
-              <button onClick={() => console.log("Connect")}>
-                Contactame<ArrowRightCircle size={25}></ArrowRightCircle>
+            <a href="#connect">
+              <button>
+                Contáctame<ArrowRightCircle size={25}></ArrowRightCircle>
               </button>
             </a>
           </Col>
           <Col xs={12} md={4} xl={4}>
             <img
               src={yo}
-              alt="Header Tag"
+              alt="Ricardo"
               className="rounded-circle img-thumbnail img-responsive"
             />
           </Col>

@@ -15,9 +15,9 @@ import gtm3 from "../assets/icons/grupotusmaquinas3.png";
 function Projects() {
   const projects1 = [
     {
-      title: "Desarrollo Plataforma Mantencion HSJD",
+      title: "Desarrollo Plataforma Mantención HSJD",
       description:
-        "Plataforma Panakeia para la gestion de tickets del area de Recursos Fisicos y sistema de bodega integrado para la administracion de materiales y solicitudes de reparacion, digitalizando procesos previamente gestionados mediante planillas Excel.",
+        "Plataforma Panakeia para la gestión de tickets del área de Recursos Físicos y sistema de bodega integrado para la administración de materiales y solicitudes de reparación, digitalizando procesos previamente gestionados mediante planillas Excel.",
       imgUrls: [vhgtrrff1, vhgtrrff2, vhgtrrff3],
       technologies: [
         "Vue.js 2",
@@ -35,7 +35,7 @@ function Projects() {
     {
       title: "Desarrollo Plataforma Abastecimiento HSLB",
       description:
-        "Modernizacion de los sistemas SIAB y Plan Anual de Compras, migrando aplicaciones desarrolladas en Visual Basic hacia una arquitectura web moderna e implementando firmas digitales para reducir el uso de documentacion fisica.",
+        "Modernización de los sistemas SIAB y Plan Anual de Compras, migrando aplicaciones desarrolladas en Visual Basic hacia una arquitectura web moderna e implementando firmas digitales para reducir el uso de documentación física.",
       imgUrls: [vhslb1, vhslb2, vhslb3],
       technologies: [
         "Vue.js 2",
@@ -51,9 +51,9 @@ function Projects() {
   ];
   const projects4 = [
     {
-      title: "Grupo Tus Maquinas - Portal",
+      title: "Grupo Tus Máquinas - Portal",
       description:
-        "Desarrollo, mantenimiento y evolucion continua del portal principal de Grupo Tus Maquinas: arriendo y venta de maquinaria, vitrina de autoatencion para publicacion de equipos y bitacora de gestion documental en tiempo real.",
+        "Desarrollo, mantenimiento y evolución continua del portal principal de Grupo Tus Máquinas: arriendo y venta de maquinaria, vitrina de autoatención para publicación de equipos y bitácora de gestión documental en tiempo real.",
       imgUrls: [gtm1, gtm2, gtm3],
       technologies: [
         "Vue.js 3",
@@ -72,7 +72,7 @@ function Projects() {
     {
       title: "BackOffice IA - Videovigilancia",
       description:
-        "Plataforma para la recepcion, visualizacion y gestion de eventos generados por sistemas de videovigilancia con analisis de Inteligencia Artificial, permitiendo administrar incidentes, visualizar evidencias y clasificar eventos.",
+        "Plataforma para la recepción, visualización y gestión de eventos generados por sistemas de videovigilancia con análisis de Inteligencia Artificial, permitiendo administrar incidentes, visualizar evidencias y clasificar eventos.",
       technologies: [
         "Vue.js 3",
         "Vite",
@@ -89,7 +89,7 @@ function Projects() {
     {
       title: "MDSystem - Control de Acceso",
       description:
-        "Plataforma web y aplicacion movil nativa para Android orientadas a la gestion de control de acceso, administracion de visitas y rondas de personal de seguridad, con automatizacion de reportes mediante Cron Jobs.",
+        "Plataforma web y aplicación móvil nativa para Android orientadas a la gestión de control de acceso, administración de visitas y rondas de personal de seguridad, con automatización de reportes mediante Cron Jobs.",
       technologies: [
         "Vue.js 3",
         "Vite",
@@ -106,7 +106,7 @@ function Projects() {
     {
       title: "Publica Express",
       description:
-        "Aplicacion desarrollada dentro de Grupo Tus Maquinas para la automatizacion e integracion de datos, complementando el portal principal mediante APIs REST reutilizables bajo una arquitectura de microservicios.",
+        "Aplicación desarrollada dentro de Grupo Tus Máquinas para la automatización e integración de datos, complementando el portal principal mediante APIs REST reutilizables bajo una arquitectura de microservicios.",
       technologies: ["Vue.js 3", "NestJS", "CakePHP 3", "PostgreSQL", "Puppeteer", "Cheerio"],
     },
   ];
@@ -124,7 +124,7 @@ function Projects() {
                 id="pills-tab"
               >
                 <Nav.Item>
-                  <Nav.Link eventKey="first">Proyecto Mantencion HSJD</Nav.Link>
+                  <Nav.Link eventKey="first">Proyecto Mantención HSJD</Nav.Link>
                 </Nav.Item>
                 <Nav.Item>
                   <Nav.Link eventKey="fourth">
@@ -132,7 +132,7 @@ function Projects() {
                   </Nav.Link>
                 </Nav.Item>
                 <Nav.Item>
-                  <Nav.Link eventKey="third">Grupo Tus Maquinas</Nav.Link>
+                  <Nav.Link eventKey="third">Grupo Tus Máquinas</Nav.Link>
                 </Nav.Item>
                 <Nav.Item>
                   <Nav.Link eventKey="fifth">Publica Express</Nav.Link>
